@@ -72,7 +72,7 @@ The request body should be in JSON format and include the following fields:
 
 ### Description
 
-This endpoint is used to authenticate a user and log them into the system. It validates the provided credentials and returns an authentication token upon success.
+This endpoint is used to authenticate a user and log them into the system. It verifies the provided credentials and returns an authentication token upon successful login.
 
 ### Method
 
@@ -95,7 +95,6 @@ The request body should be in JSON format and include the following fields:
 - **Body:**
   ```json
   {
-    "message": "Login successful",
     "user": {
       "id": "<user_id>",
       "name": "<user_name>",
@@ -117,7 +116,7 @@ The request body should be in JSON format and include the following fields:
     }
     ```
 
-- **Status Code:** `401 Unauthorized`
+- **Status Code:** `400 Bad Request`
 
   - **Reason:** Invalid email or password.
   - **Body:**
